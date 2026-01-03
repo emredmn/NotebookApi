@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotebookApi", "NotebookApi\NotebookApi.csproj", "{C848007F-0D52-4329-AD18-0B53D631B2F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C848007F-0D52-4329-AD18-0B53D631B2F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C848007F-0D52-4329-AD18-0B53D631B2F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C848007F-0D52-4329-AD18-0B53D631B2F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C848007F-0D52-4329-AD18-0B53D631B2F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2524E570-A016-4B29-A651-2FBF985F8FA6}
+	EndGlobalSection
+EndGlobal
